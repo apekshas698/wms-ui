@@ -5,14 +5,14 @@ point**; the other 24 locations each store one pallet. Technicians load and unlo
 shuttle, auditors inspect occupancy and history, admins manage users.
 
 - **UI** (this repo): React 18 + TypeScript + Vite + MUI, TanStack Query, Recharts, Playwright
-- **API**: Django 4.2 + Django REST Framework — `<API_REPO_URL>` ([setup README](<API_REPO_URL>#readme))
+- **API**: Django 4.2 + Django REST Framework — `https://github.com/apekshas698/wms-api` ([setup README](https://github.com/apekshas698/wms-api#readme))
 
 | | URL |
 |---|---|
-| UI repository | `<UI_REPO_URL>` |
-| API repository | `<API_REPO_URL>` |
-| Hosted UI / login | `<HOSTED_UI_URL>/login` |
-| Hosted API | `<HOSTED_API_URL>` (health: `<HOSTED_API_URL>/health/`) |
+| UI repository | `https://github.com/apekshas698/wms-ui` |
+| API repository | `https://github.com/apekshas698/wms-api` |
+| Hosted UI / login | `https://wms-ui-apeksha.vercel.app/login` |
+| Hosted API | `https://wms-api-eh76.onrender.com` (health: `https://wms-api-eh76.onrender.com/health/`) |
 
 Demo usernames: `demo_admin`, `demo_auditor`, `demo_technician` (passwords are supplied separately,
 never stored in the repositories).
